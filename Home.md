@@ -1,3 +1,4 @@
 Welcome to the P1BIPerezZamora wiki!
 Documento:
-[P1doc.docx](https://github.com/davidzamora9aSyC/P1BIPerezZamora/files/14899602/P1doc.docx)
+
+[P1doc.pdf](https://github.com/davidzamora9aSyC/P1BIPerezZamora/files/14899616/P1doc.pdf)
